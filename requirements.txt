@@ -1,0 +1,10 @@
+streamlit
+pandas
+numpy
+scikit-learn
+matplotlib
+plotly
+
+#Run after update:
+#python generate_data.py   # generates data/transactions.csv
+#streamlit run app.py      # launches the web app 
