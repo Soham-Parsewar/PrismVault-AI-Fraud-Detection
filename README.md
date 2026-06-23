@@ -6,7 +6,7 @@ PrismVault is a machine learning–driven fraud detection platform designed to i
 
 The system combines **Isolation Forest** and **Random Forest** models to detect unusual transaction patterns, estimate fraud probability, and provide actionable insights through an interactive analytics dashboard.
 
----
+
 
 ## 🚀 Overview
 
