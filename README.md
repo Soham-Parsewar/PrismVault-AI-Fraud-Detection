@@ -16,7 +16,6 @@ Traditional rule-based systems often struggle to detect emerging fraud patterns 
 
 PrismVault addresses this challenge by leveraging machine learning techniques to automatically identify suspicious transactions, prioritize high-risk activities, and assist analysts in fraud investigation.
 
----
 
 ## 🎯 Key Features
 
@@ -30,13 +29,11 @@ PrismVault addresses this challenge by leveraging machine learning techniques to
 - 📉 Fraud Cluster Visualization
 - 📋 Risk-Based Decision Engine
 
----
 
 ## 🏗️ System Architecture
 
 ![Architecture](images/architecture.png)
 
----
 
 ## ⚙️ Workflow
 
@@ -65,7 +62,6 @@ H --> I[Fraud Classification]
 I --> J[Analytics Dashboard]
 ```
 
----
 
 ## 🧠 Machine Learning Pipeline
 
@@ -80,7 +76,6 @@ Features include:
 - Transaction Hour
 - Normalized Transaction Amount
 
----
 
 ### 2. Anomaly Detection
 
@@ -91,7 +86,6 @@ Output:
 - Anomaly Score
 - Outlier Detection
 
----
 
 ### 3. Fraud Classification
 
@@ -102,7 +96,6 @@ Output:
 - Fraud Probability Score
 - Risk Classification
 
----
 
 ### 4. Decision Engine
 
@@ -120,7 +113,6 @@ or
 Normal
 ```
 
----
 
 ## 📊 Dashboard Preview
 
@@ -137,7 +129,6 @@ The dashboard provides:
 - Fraud Cluster Analysis
 - High-Risk Transaction Queue
 
----
 
 ## 📈 Fraud Cluster Visualization
 
@@ -145,7 +136,6 @@ The dashboard provides:
 
 The visualization highlights suspicious transactions that appear as outliers based on transaction amount and timing patterns.
 
----
 
 ## 📂 Project Structure
 
@@ -168,7 +158,6 @@ PrismVault-AI-Fraud-Detection/
 └── .gitignore
 ```
 
----
 
 ## 🛠️ Tech Stack
 
@@ -182,7 +171,6 @@ PrismVault-AI-Fraud-Detection/
 | Model Types | Isolation Forest, Random Forest |
 | Dataset | Synthetic Financial Transactions |
 
----
 
 ## 📦 Installation
 
@@ -204,7 +192,6 @@ Install dependencies:
 pip install -r requirements.txt
 ```
 
----
 
 ## ▶️ Running the Project
 
@@ -226,7 +213,6 @@ Open:
 http://localhost:8501
 ```
 
----
 
 ## 📊 Sample Insights Generated
 
@@ -237,7 +223,6 @@ http://localhost:8501
 - High-risk transaction prioritization
 - Transaction anomaly detection
 
----
 
 ## 🔒 Real-World Applications
 
@@ -248,20 +233,6 @@ http://localhost:8501
 - Transaction Surveillance Systems
 - Financial Compliance Monitoring
 
----
-
-## 🚀 Future Enhancements
-
-- [ ] XGBoost-based fraud detection
-- [ ] SHAP Explainable AI integration
-- [ ] Real-time API scoring service
-- [ ] Live transaction stream processing
-- [ ] User authentication system
-- [ ] AWS cloud deployment
-- [ ] Advanced behavioral profiling
-- [ ] Graph-based fraud detection
-
----
 
 ## 🎓 Learning Outcomes
 
@@ -275,7 +246,6 @@ Through this project, I gained hands-on experience with:
 - Model Evaluation
 - End-to-End ML Application Development
 
----
 
 ## 👨‍💻 Author
 
@@ -288,4 +258,3 @@ B.Tech Computer Science Engineering
 - Data Analytics
 - Software Development
 
----
